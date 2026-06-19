@@ -1,0 +1,6 @@
+{
+  "name": "Student Activities",
+  "description": "An offline-first student daily life planner to manage timetables, track homework tasks, log attendance, and record daily reflection journals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
